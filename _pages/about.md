@@ -14,5 +14,5 @@ technical experience, and professional development.
 My projects focus on:
 - Robotics and autonomous systems
 - Embedded hardware and software development
-- Computer vision
+- Autonomous vehicles and computer vision
 - Control systems and sensor integration
