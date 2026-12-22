@@ -11,10 +11,7 @@ autonomous vehicles.
 This website showcases my engineering projects,
 technical experience, and professional development.
 
-#Featured Work
-
 My projects focus on:
-
 - Robotics and autonomous systems
 - Embedded hardware and software development
 - Computer vision and machine learning
