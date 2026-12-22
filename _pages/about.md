@@ -1,10 +1,10 @@
 ---
 layout: single
 permalink: /
-title: "Welcome to My Engineering Portfolio"
+title: "About Me"
 author_profile: true
 ---
-I'm Rainer Dolmanet, a Computer Engineering professional
+Welcome! I'm Rainer Dolmanet, a Computer Engineering professional
 with a concentration in robotics, drones, embedded systems, and
 autonomous vehicles.
 
@@ -14,5 +14,5 @@ technical experience, and professional development.
 My projects focus on:
 - Robotics and autonomous systems
 - Embedded hardware and software development
-- Computer vision and machine learning
+- Computer vision
 - Control systems and sensor integration
